@@ -13,7 +13,7 @@
 - P1-C | 1 | Track C synthesis | PASSED (conditional) | main | Gate 0 | docs/research/phase-1/synthesis/track-c-diagnostics-decision-synthesis.md | gaps noted
 - P2-1 | 2 | Architecture docs | PASSED (conditional) | main | Gate 1 | docs/architecture/ | files created
 - P2-2 | 2 | Contracts | PASSED (conditional) | main | Gate 1 | docs/contracts/ | files created
-- P3-3 | 3 | Workspace provisioner | PASSED | main | P3-1 | src/workspace/provisioner.ts | 1 test pass
+- P3-4 | 3 | Integrated mock worker under bwrap | PASSED | main | P3-2,P3-3 | src/integration/end-to-end.test.ts | 1 test pass
 | P4-* | 4 | Diagnostics & profiles | NOT_STARTED | main | Gate 3 | src/... | TBD |
 | P5-* | 5 | Delegation MVP | NOT_STARTED | main | Gate 4 | src/... | TBD |
 | P6-* | 6 | Benchmarks & comparison | NOT_STARTED | main | Gate 5 | src/... | TBD |
