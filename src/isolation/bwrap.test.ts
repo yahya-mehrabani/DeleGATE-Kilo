@@ -3,7 +3,8 @@ import assert from "node:assert/strict";
 import { spawnSync } from "node:child_process";
 import { bwrapArgs } from "./bwrap.js";
 
-const BWRAP = "/opt/kilo-cloud/cli/e06584b6f591e56d4008cbea2ced93b4f346159430fb93c8455630e032552985/c918e627-8059-4cea-bbbf-5f220ce0830e/package/bin/bwrap";
+import { execSync } from "node:child_process";
+const BWRAP = execSync("find /opt/kilo-cloud -name bwrap -type f | head -1", { encoding: "utf8" }).trim();
 
 test("bwrap denies network", () => {
   const r = spawnSync(BWRAP, [...bwrapArgs("/tmp/scratchpad"), "--", "sh", "-c", "cat /proc/net/dev >/dev/null 2>&1; echo ok"], { encoding: "utf8" });
