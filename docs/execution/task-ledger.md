@@ -15,7 +15,7 @@
 - P2-2 | 2 | Contracts | PASSED (conditional) | main | Gate 1 | docs/contracts/ | files created
 - P3-4 | 3 | Integrated mock worker under bwrap | PASSED | main | P3-2,P3-3 | src/integration/end-to-end.test.ts | 1 test pass
 - P4-2 | 4 | Evidence registry + unattended gate | PASSED | main | P4-1 | src/capability/evidence.ts | 2 tests pass
-| P5-* | 5 | Delegation MVP | NOT_STARTED | main | Gate 4 | src/... | TBD |
+- P5-1 | 5 | Delegation MVP (2 workers) | PASSED | main | Gate 3 | src/delegation/orchestrator.ts | 1 test pass (2 workers)
 | P6-* | 6 | Benchmarks & comparison | NOT_STARTED | main | Gate 5 | src/... | TBD |
 | P7-* | 7 | Onboarding & drift | NOT_STARTED | main | Gate 6 | src/... | TBD |
 | P8-* | 8 | Release readiness | NOT_STARTED | main | Gate 7 | docs/release/... | TBD |
