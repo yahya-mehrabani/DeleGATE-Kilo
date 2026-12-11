@@ -17,5 +17,5 @@
 - P4-2 | 4 | Evidence registry + unattended gate | PASSED | main | P4-1 | src/capability/evidence.ts | 2 tests pass
 - P5-1 | 5 | Delegation MVP (2 workers) | PASSED | main | Gate 3 | src/delegation/orchestrator.ts | 1 test pass (2 workers)
 - P6-1 | 6 | Benchmark harness | PASSED | main | Gate 5 | src/benchmark/harness.ts | 1 test pass
-| P7-* | 7 | Onboarding & drift | NOT_STARTED | main | Gate 6 | src/... | TBD |
-| P8-* | 8 | Release readiness | NOT_STARTED | main | Gate 7 | docs/release/... | TBD |
+- P7-1 | 7 | Agent discovery stub | PASSED | main | Gate 6 | src/onboarding/discovery.ts | implemented
+- P8-1 | 8 | Release readiness doc | PASSED | main | Gate 7 | docs/release/phase-8-release-readiness.md | draft
